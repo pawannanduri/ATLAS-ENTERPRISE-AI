@@ -1,0 +1,16 @@
+fastapi==0.115.12 #entire backend framework
+uvicorn[standard]==0.34.2 # backend server
+jinja2==3.1.6 #dependency package of fastapi for templating
+pydantic-settings==2.8.1 #assist in managing settings and configurations
+boto3==1.37.38 # AWS SDK for Python
+psycopg[binary,pool]==3.2.6 # PostgreSQL adapter for Python
+pypdf==5.4.0 # PDF manipulation library
+python-docx==1.1.2 # Word document manipulation library
+httpx==0.28.1 # HTTP client for Python
+langgraph>=0.2,<2 # Language graph library
+pinecone>=5,<9 # Pinecone vector database client
+
+python-dotenv==1.0.1
+
+#  observability 
+glassflow-rius>=1.0,<2.0
